@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kanban Board</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>Kanban Board</h1>
+    <p class="subtitle">A small task board. Add tasks, move them across columns, and clear finished work.</p>
+  </header>
+
+  <section class="controls">
+    <div class="add-form">
+      <input id="cardTitle" type="text" placeholder="Task title" />
+      <input id="cardDesc" type="text" placeholder="Description (optional)" />
+      <button id="addBtn">Add Task</button>
+    </div>
+    <div class="util-row">
+      <input id="searchInput" type="text" placeholder="Search tasks..." />
+      <button id="clearDoneBtn">Clear Done</button>
+    </div>
+  </section>
+
+  <main class="board">
+    <div class="column" data-column="todo">
+      <div class="column-header">
+        <h2>To Do</h2>
+        <span class="count" id="todo-count">0</span>
+      </div>
+      <div class="cards" id="todo-cards"></div>
+    </div>
+
+    <div class="column" data-column="doing">
+      <div class="column-header">
+        <h2>In Progress</h2>
+        <span class="count" id="doing-count">0</span>
+      </div>
+      <div class="cards" id="doing-cards"></div>
+    </div>
+
+    <div class="column" data-column="done">
+      <div class="column-header">
+        <h2>Done</h2>
+        <span class="count" id="done-count">0</span>
+      </div>
+      <div class="cards" id="done-cards"></div>
+    </div>
+  </main>
+
+  <div id="editPanel" class="edit-panel" style="display:none;">
+    <div class="edit-box">
+      <h3>Edit Task</h3>
+      <input id="editInput" type="text" />
+      <div class="edit-actions">
+        <button id="editSave">Save</button>
+        <button id="editCancel">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="utils.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

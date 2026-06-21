@@ -1,0 +1,9 @@
+{
+  "name": "kanban-board",
+  "version": "1.0.0",
+  "description": "A small vanilla-JavaScript Kanban board used as a debugging lab.",
+  "scripts": {
+    "start": "npx --yes serve ."
+  },
+  "license": "MIT"
+}
